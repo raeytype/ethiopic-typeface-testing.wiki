@@ -1,4 +1,43 @@
 # For All PowerShell Versions
+
+
+
+To view UTF-8 encoded content in PowerShell, the method depends on whether you are using Windows PowerShell (version 5.1 and earlier) or PowerShell (Core) (version 6 and later).  To check your PowerShell version execute within the shell:
+
+    echo $PSVersionTable
+
+The output will indicate a number like `5.1` or `7.6`, etc.
+
+# Updating PowerShell
+
+    winget install --id Microsoft.PowerShell --source winget
+
+
+https://learn.microsoft.com/en-us/powershell/scripting/install/install-powershell-on-windows
+
+
+<img width="985" height="357" alt="PowerShell-StartMenu-Search" src="https://github.com/user-attachments/assets/3b60acc1-2726-4a07-9947-4d0696d5dcb5" />
+
+
+
+
+# For PowerShell version 6 and later:
+
+
+## Font Configuration
+
+
+## Viewing Unicode Files
+
+PowerShell (Core) defaults to UTF-8 encoding. Therefore, when you use cmdlets like `Get-Content` to read a file .
+
+
+
+
+# For PowerShell version 5.1 and earlier:
+
+## Font Configuration
+
 For any version of `PowerShell` you will need to set the `GeezMono` font as the default font (which must be installed before launching PowerShell). To do so:
 
 1) Click the PowerShell icon in the upper-right corner of the shell window and select `Properties`.
@@ -12,17 +51,7 @@ For any version of `PowerShell` you will need to set the `GeezMono` font as the 
 3) Click OK.
 
 
-To view UTF-8 encoded content in PowerShell, the method depends on whether you are using Windows PowerShell (version 5.1 and earlier) or PowerShell (Core) (version 6 and later).
-
-
-# For PowerShell version 6 and later:
-
-PowerShell (Core) defaults to UTF-8 encoding. Therefore, when you use cmdlets like `Get-Content` to read a file .
-
-
-
-
-# For PowerShell version 5.1 and later:
+## Viewing Unicode Files
 
 Windows PowerShell does not default to UTF-8 and may misinterpret UTF-8 encoded files without a BOM, often defaulting to the system's legacy ANSI codepage. To correctly view UTF-8 content: Specify Encoding when Reading Files.
 When using Get-Content to read a file that you know is UTF-8 encoded, explicitly specify the encoding:
