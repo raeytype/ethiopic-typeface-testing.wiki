@@ -37,7 +37,7 @@ Configuration and testing notes for various terminals and applications.
   * Xterm
 * Windows
   * Command
-  * [PowerShell](owerShell)
+  * [PowerShell](Testing-in-PowerShell)
   * WSL Terminals
 
 ## IDEs
