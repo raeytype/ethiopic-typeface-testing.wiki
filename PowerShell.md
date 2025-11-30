@@ -1,8 +1,12 @@
 # For All PowerShell Versions
 
+For any version of `PowerShell` you will need to set the `GeezMono` font as the default font (which must be installed before launching PowerShell). This page provides the details for configuring the default font for `PowerShell` versions 6 and later, as well as for earlier versions.
 
+To view UTF-8 encoded content in PowerShell, the method depends on whether you are using Windows PowerShell (version 5.1 and earlier) or PowerShell (Core) (version 6 and later). 
 
-To view UTF-8 encoded content in PowerShell, the method depends on whether you are using Windows PowerShell (version 5.1 and earlier) or PowerShell (Core) (version 6 and later).  To check your PowerShell version execute within the shell:
+It is recommended, but not required, that you update to the latest version of PowerShell before proceeding to have the simplest experience.
+
+To check your PowerShell version execute within the shell:
 
     echo $PSVersionTable
 
@@ -10,21 +14,39 @@ The output will indicate a number like `5.1` or `7.6`, etc.
 
 # Updating PowerShell
 
+The recommended approach for updating `PowerSehll` is at the shell command line as per:
+
     winget install --id Microsoft.PowerShell --source winget
 
+Full details and other installation options, are given in this [Microsoft help page](https://learn.microsoft.com/en-us/powershell/scripting/install/install-powershell-on-windows)
 
-https://learn.microsoft.com/en-us/powershell/scripting/install/install-powershell-on-windows
+Once installed, your earlier version of `PowerShell` will remain.  Be sure to launch `PowerShell 7` specifically:
 
-
-<img width="985" height="357" alt="PowerShell-StartMenu-Search" src="https://github.com/user-attachments/assets/3b60acc1-2726-4a07-9947-4d0696d5dcb5" />
-
-
+<img width="968" height="333" alt="PowerShell-StartMenu-Search" src="https://github.com/user-attachments/assets/0949aee8-d6c2-4876-84f3-2df5ac415acc" />
 
 
-# For PowerShell version 6 and later:
+
+
+
+# Using PowerShell version 5.1 and later:
 
 
 ## Font Configuration
+
+
+1) Click the PowerShell `v` menu next to a tab and select `Settings`:
+
+<img width="775" height="420" alt="PowerShell7-Settings" src="https://github.com/user-attachments/assets/d24af67d-0ede-42da-9aa8-208332c2b19b" />
+
+2) Next, click `Defaults` and then `Appearance`:
+
+<img width="1480" height="920" alt="PowerShell7-Settings-Appearance" src="https://github.com/user-attachments/assets/f8bfa77f-f387-4811-a271-8c6828893a35" />
+
+3) Under the `Text` section, look for `Font face` and and typin in the `GeezMono` font:
+
+<img width="1478" height="1870" alt="PowerShell7-Settings-Appearance-Text" src="https://github.com/user-attachments/assets/45fd38be-126a-48d8-bcb2-544611ec3900" />
+
+4) Click Save.
 
 
 ## Viewing Unicode Files
@@ -34,11 +56,9 @@ PowerShell (Core) defaults to UTF-8 encoding. Therefore, when you use cmdlets li
 
 
 
-# For PowerShell version 5.1 and earlier:
+# Using PowerShell version 5.1 and earlier:
 
 ## Font Configuration
-
-For any version of `PowerShell` you will need to set the `GeezMono` font as the default font (which must be installed before launching PowerShell). To do so:
 
 1) Click the PowerShell icon in the upper-right corner of the shell window and select `Properties`.
 
